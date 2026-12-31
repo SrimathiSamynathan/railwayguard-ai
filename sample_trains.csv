@@ -1,0 +1,17 @@
+train,type,origin,destination,progress,speed,delay,track_wear
+20001,Vande Bharat,Delhi,Jaipur,0.40,120,2,15
+20002,Freight,Delhi,Jaipur,0.36,45,35,70
+20003,Rajdhani,Mumbai,Pune,0.62,100,5,20
+20004,Passenger,Mumbai,Pune,0.58,55,28,65
+20005,Express,Jaipur,Ahmedabad,0.20,85,12,30
+20006,Express,Ahmedabad,Mumbai,0.75,90,48,80
+20007,Vande Bharat,Pune,Bengaluru,0.33,125,0,10
+20008,Passenger,Bengaluru,Chennai,0.90,60,18,45
+20009,Freight,Chennai,Hyderabad,0.50,40,60,85
+20010,Express,Hyderabad,Nagpur,0.15,80,8,25
+20011,Rajdhani,Nagpur,Bhopal,0.88,110,3,18
+20012,Passenger,Bhopal,Delhi,0.45,65,22,50
+20013,Rajdhani,Delhi,Lucknow,0.55,115,10,35
+20014,Express,Lucknow,Patna,0.70,75,55,75
+20015,Freight,Patna,Kolkata,0.25,42,40,60
+20016,Express,Kolkata,Guwahati,0.93,70,16,55
